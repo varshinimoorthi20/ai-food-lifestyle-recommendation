@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+python-dotenv
+openai
+scikit-learn
+numpy
+sentence-transformers
+faiss-cpu

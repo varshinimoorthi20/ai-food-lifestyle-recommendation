@@ -1,0 +1,132 @@
+{
+    "23ad123@drngpit.ac.in": [
+        {
+            "date": "2026-01-17 17:23",
+            "goal": "maintenance (moderate)",
+            "plan": {
+                "breakfast": {
+                    "item": "Tofu Steam",
+                    "explanation": "Chosen for your vegan preference."
+                },
+                "lunch": {
+                    "item": "Masala Salad with Mint",
+                    "explanation": "Balanced meal from your personalized list."
+                },
+                "dinner": {
+                    "item": "Tofu Curry",
+                    "explanation": "Light and easy to digest."
+                },
+                "daily_tip": "Maintain a balanced plate: 50% veggies, 25% protein, 25% carbs.",
+                "why_this_plan": "Based on your goal of 'maintenance' and 'moderate' activity level, we focused on balanced macronutrients to maintain your current weight.",
+                "allergy_warning": "\u26a0\ufe0f Foods containing 'beetroot' were excluded."
+            }
+        },
+        {
+            "date": "2026-01-17 17:19",
+            "goal": "maintenance (moderate)",
+            "plan": {
+                "breakfast": {
+                    "item": "Apple Garlic",
+                    "explanation": "Chosen for your vegan preference."
+                },
+                "lunch": {
+                    "item": "Apple Pepper",
+                    "explanation": "Balanced meal from your personalized list."
+                },
+                "dinner": {
+                    "item": "Sour Tofu Soup",
+                    "explanation": "Light and easy to digest."
+                },
+                "daily_tip": "Maintain a balanced plate: 50% veggies, 25% protein, 25% carbs.",
+                "why_this_plan": "Based on your goal of 'maintenance' and 'moderate' activity level, we focused on balanced macronutrients to maintain your current weight.",
+                "allergy_warning": "\u26a0\ufe0f Foods containing 'beetroot' were excluded."
+            }
+        },
+        {
+            "date": "2026-01-15 13:11",
+            "goal": "weight loss (moderate)",
+            "plan": {
+                "breakfast": {
+                    "item": "Paneer Tikka",
+                    "explanation": "Chosen for your veg preference."
+                },
+                "lunch": {
+                    "item": "Fruit Salad",
+                    "explanation": "Balanced meal from your personalized list."
+                },
+                "dinner": {
+                    "item": "Oats",
+                    "explanation": "Light and easy to digest."
+                },
+                "daily_tip": "Drink a glass of water before every meal to reduce appetite.",
+                "why_this_plan": "Based on your goal of 'weight loss' and 'moderate' activity level, we selected low-calorie, high-satiety foods to create a calorie deficit without hunger.",
+                "allergy_warning": "\u26a0\ufe0f Foods containing 'spinach' were excluded."
+            }
+        },
+        {
+            "date": "2026-01-15 13:04",
+            "goal": "weight loss (moderate)",
+            "plan": {
+                "breakfast": {
+                    "item": "Quinoa",
+                    "explanation": "Chosen for your veg preference."
+                },
+                "lunch": {
+                    "item": "Fruit Salad",
+                    "explanation": "Balanced meal from your personalized list."
+                },
+                "dinner": {
+                    "item": "Chickpea Curry",
+                    "explanation": "Light and easy to digest."
+                },
+                "daily_tip": "Drink a glass of water before every meal to reduce appetite.",
+                "why_this_plan": "Based on your goal of 'weight loss' and 'moderate' activity level, we selected low-calorie, high-satiety foods to create a calorie deficit without hunger.",
+                "allergy_warning": null
+            }
+        },
+        {
+            "date": "2026-01-15 13:03",
+            "goal": "fitness (high)",
+            "plan": {
+                "breakfast": {
+                    "item": "Salmon",
+                    "explanation": "Chosen for your non-veg preference."
+                },
+                "lunch": {
+                    "item": "Egg Curry",
+                    "explanation": "Balanced meal from your personalized list."
+                },
+                "dinner": {
+                    "item": "Chicken Biryani",
+                    "explanation": "Light and easy to digest."
+                },
+                "daily_tip": "Ensure you get protein within 30 mins post-workout.",
+                "why_this_plan": "Based on your goal of 'fitness' and 'high' activity level, we prioritized high-protein options to support muscle recovery and growth.",
+                "allergy_warning": null
+            }
+        }
+    ],
+    "test_1768462196@example.com": [
+        {
+            "date": "2026-01-15 13:00",
+            "goal": "Weight Loss (Moderate)",
+            "plan": {
+                "breakfast": {
+                    "item": "Palak Paneer",
+                    "explanation": "Chosen for your Veg preference."
+                },
+                "lunch": {
+                    "item": "Quinoa",
+                    "explanation": "Balanced meal from your personalized list."
+                },
+                "dinner": {
+                    "item": "Chapati",
+                    "explanation": "Light and easy to digest."
+                },
+                "daily_tip": "Drink a glass of water before every meal to reduce appetite.",
+                "why_this_plan": "Based on your goal of 'Weight Loss' and 'Moderate' activity level, we selected low-calorie, high-satiety foods to create a calorie deficit without hunger.",
+                "allergy_warning": null
+            }
+        }
+    ]
+}
